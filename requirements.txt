@@ -1,0 +1,16 @@
+numpy
+pandas 
+joblib
+matplotlib
+seaborn
+pillow
+streamlit
+tensorflow
+tensorflow-hub
+scikit-learn
+jupyter 
+keras-tuner
+imbalanced-learn
+fsspec 
+huggingface_hub
+wordcloud
